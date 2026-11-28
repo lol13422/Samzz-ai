@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b12">
+<title>SAMZZ AI — Your AI workspace</title>
+<style>
+:root{--bg:#090b12;--panel:#111522;--panel2:#171d2d;--line:#252d40;--text:#f5f7ff;--muted:#9aa5bb;--accent:#8b7cff;--accent2:#55d6be}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#24204a 0%,transparent 42%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial}
+button,input,textarea{font:inherit}button{cursor:pointer}.app{max-width:1100px;margin:auto;min-height:100vh;padding:20px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0 24px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.12em}.logo{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,#9d8cff,#55d6be);display:grid;place-items:center;color:#080b12;font-weight:900;font-size:18px;box-shadow:0 8px 30px #8b7cff44}.status{color:var(--muted);font-size:12px;border:1px solid var(--line);border-radius:99px;padding:7px 11px}
+.hero{text-align:center;padding:30px 0 22px}.eyebrow{color:var(--accent2);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.05;margin:12px 0;background:linear-gradient(100deg,#fff 25%,#b7adff 65%,#78e8d5);color:transparent;background-clip:text}.hero p{color:var(--muted);max-width:570px;margin:0 auto}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px;margin-top:20px}.side,.workspace{background:#0f1320cc;border:1px solid var(--line);border-radius:20px}.side{padding:14px;height:max-content}.side h3{font-size:11px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;margin:5px 8px 10px}.tool{width:100%;display:flex;gap:10px;align-items:center;border:0;background:transparent;color:#cbd2e2;text-align:left;padding:11px;border-radius:12px;margin:3px 0}.tool:hover,.tool.active{background:var(--panel2);color:white}.tool.active{outline:1px solid #6257bc66}.tool span:first-child{width:24px;text-align:center}.side-note{font-size:12px;color:var(--muted);padding:12px 8px 4px}
+.workspace{padding:18px;min-height:570px;display:flex;flex-direction:column}.topline{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:14px;border-bottom:1px solid var(--line)}.topline h2{font-size:17px;margin:0}.tiny{font-size:12px;color:var(--muted)}.keyrow{display:flex;gap:8px;margin:14px 0 8px}.keyrow input{min-width:0;flex:1}.field{width:100%;background:#0a0e18;border:1px solid var(--line);border-radius:12px;color:white;padding:12px 13px;outline:none}.field:focus{border-color:#887cff}.smallbtn,.send,.clear{border:1px solid var(--line);background:var(--panel2);color:white;border-radius:12px;padding:10px 13px}.smallbtn:hover,.clear:hover{border-color:#887cff}.notice{font-size:11px;color:var(--muted);margin:0 0 12px}.messages{flex:1;min-height:290px;max-height:440px;overflow:auto;padding:10px 2px;display:flex;flex-direction:column;gap:12px}.welcome{text-align:center;margin:auto;max-width:390px;padding:25px 10px}.welcome .orb{font-size:34px;margin-bottom:10px}.welcome h3{margin:0 0 6px}.welcome p{color:var(--muted);font-size:13px}.bubble{max-width:88%;padding:12px 14px;border-radius:15px;white-space:pre-wrap;overflow-wrap:anywhere}.user{align-self:flex-end;background:#6658d9;color:white;border-bottom-right-radius:5px}.bot{align-self:flex-start;background:#171d2d;border:1px solid var(--line);border-bottom-left-radius:5px}.typing{color:var(--muted);font-size:13px;padding:8px}.composer{border-top:1px solid var(--line);padding-top:14px}.composer textarea{resize:vertical;min-height:58px;max-height:160px}.composebottom{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:9px}.send{background:linear-gradient(120deg,#8978ff,#6255d4);border:0;font-weight:700;padding:10px 19px}.send:disabled{opacity:.5;cursor:wait}.clear{font-size:12px;padding:8px 10px}.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.chip{font-size:12px;background:#141a29;color:#c5cbe0;border:1px solid var(--line);border-radius:99px;padding:7px 10px}.chip:hover{border-color:#887cff}
+footer{text-align:center;color:#737f97;font-size:11px;padding:20px 0 8px}
+@media(max-width:700px){.app{padding:13px}.hero{padding:20px 0 10px}.layout{grid-template-columns:1fr}.side{display:flex;overflow:auto;gap:5px;padding:9px}.side h3,.side-note{display:none}.tool{white-space:nowrap;width:auto;flex:0 0 auto;padding:9px 12px}.workspace{min-height:590px;padding:13px}.messages{min-height:320px}.status{font-size:10px}.keyrow{flex-wrap:wrap}.keyrow input{flex-basis:100%}}
+</style>
+</head>
+<body>
+<div class="app">
+<header><div class="brand"><div class="logo">S</div><span>SAMZZ AI</span></div><div class="status">✦ YOUR AI WORKSPACE</div></header>
+<section class="hero"><div class="eyebrow">Think smarter · Create faster</div><h1>Meet your AI sidekick.</h1><p>Ask anything, shape ideas, write better and get unstuck — all from one clean workspace.</p></section>
+<div class="layout">
+<aside class="side"><h3>Workspace</h3>
+<button class="tool active" data-mode="chat"><span>✦</span> AI Chat</button>
+<button class="tool" data-mode="write"><span>✎</span> Writing Assistant</button>
+<button class="tool" data-mode="summarize"><span>▤</span> Summarizer</button>
+<button class="tool" data-mode="translate"><span>文</span> Translator</button>
+<button class="tool" data-mode="ideas"><span>✧</span> Idea Generator</button>
+<button class="tool" data-mode="explain"><span>◉</span> Simple Explainer</button>
+<div class="side-note">Choose a tool, enter a prompt and let SAMZZ help you get started.</div></aside>
+<main class="workspace">
+<div class="topline"><div><h2 id="modeTitle">AI Chat</h2><div class="tiny" id="modeSub">A curious mind is a powerful tool.</div></div><button class="clear" id="clearBtn">Clear chat</button></div>
+<div class="keyrow"><input id="apiKey" class="field" type="password" autocomplete="off" placeholder="Paste your Gemini API key to activate AI"><button id="toggleKey" class="smallbtn">Show</button></div>
+<p class="notice">Your key stays in this tab and is not saved by this page. For a public production app, connect the model through a secure server instead of exposing a shared key.</p>
+<div class="messages" id="messages"><div class="welcome" id="welcome"><div class="orb">✦</div><h3>What can I help you with?</h3><p>Start with a question or choose a quick prompt below. Add your own API key above to enable real AI responses.</p><div class="chips"><button class="chip" data-prompt="Give me 5 creative project ideas">Give me ideas</button><button class="chip" data-prompt="Explain artificial intelligence in simple words">Explain AI simply</button><button class="chip" data-prompt="Help me write a confident introduction about myself">Write an intro</button></div></div></div>
+<div class="composer"><textarea id="prompt" class="field" placeholder="Message SAMZZ AI..." rows="2"></textarea><div class="composebottom"><span class="tiny">Enter to send · Shift + Enter for a new line</span><button class="send" id="sendBtn">Send ↗</button></div></div>
+</main>
+</div>
+<footer>SAMZZ AI · Built for curious minds · AI responses require your own API connection.</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s), messages=$('#messages'), promptBox=$('#prompt'), keyBox=$('#apiKey');
+const modes={
+ chat:['AI Chat','A curious mind is a powerful tool.','You are SAMZZ AI, a helpful, clear and friendly assistant. Answer accurately and admit uncertainty.'],
+ write:['Writing Assistant','Turn rough thoughts into clear writing.','You are a writing assistant. Help improve clarity, structure and tone. Ask for missing context only when needed.'],
+ summarize:['Summarizer','Turn long text into the key points.','Summarize the user-provided text accurately. Use concise bullets and preserve important details.'],
+ translate:['Translator','Translate while keeping the original meaning.','Translate the user text. If the target language is unclear, ask which language they want.'],
+ ideas:['Idea Generator','Fresh starting points for your next project.','Generate original, practical ideas. Organize them clearly and include useful next steps.'],
+ explain:['Simple Explainer','Make complicated topics easier to understand.','Explain the topic in simple, age-appropriate language with a short example.']
+};
+let mode='chat', history=[];
+function addBubble(text,who){const d=document.createElement('div');d.className='bubble '+who;d.textContent=text;messages.appendChild(d);messages.scrollTop=messages.scrollHeight;return d}
+function setMode(m){mode=m;document.querySelectorAll('.tool').forEach(b=>b.classList.toggle('active',b.dataset.mode===m));$('#modeTitle').textContent=modes[m][0];$('#modeSub').textContent=modes[m][1];promptBox.placeholder=m==='summarize'?'Paste the text you want summarized...':'Message SAMZZ AI...';}
+document.querySelectorAll('.tool').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.mode)));
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{promptBox.value=b.dataset.prompt;promptBox.focus()}));
+$('#toggleKey').onclick=()=>{keyBox.type=keyBox.type==='password'?'text':'password';$('#toggleKey').textContent=keyBox.type==='password'?'Show':'Hide'};
+$('#clearBtn').onclick=()=>{history=[];messages.innerHTML='<div class="welcome" id="welcome"><div class="orb">✦</div><h3>Fresh start.</h3><p>Your next great idea starts here.</p></div>'};
+async function send(){
+ const text=promptBox.value.trim();if(!text)return;
+ const key=keyBox.value.trim();if(!key){addBubble('Please add your Gemini API key above to activate real AI replies. The website interface works, but AI generation needs an API connection.','bot');return}
+ promptBox.value='';addBubble(text,'user');history.push({role:'user',parts:[{text}]});
+ const wait=document.createElement('div');wait.className='typing';wait.textContent='SAMZZ is thinking…';messages.appendChild(wait);messages.scrollTop=messages.scrollHeight;$('#sendBtn').disabled=true;
+ try{
+  const contents=history.slice(-16);
+  const res=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({systemInstruction:{parts:[{text:modes[mode][2]}]},contents,generationConfig:{temperature:0.7,maxOutputTokens:1200}})});
+  const data=await res.json();if(!res.ok)throw new Error(data.error?.message||'Request failed. Check your API key and model access.');
+  const answer=data.candidates?.[0]?.content?.parts?.map(p=>p.text||'').join('').trim()||'I could not create a response. Please try again.';
+  history.push({role:'model',parts:[{text:answer}]});wait.remove();addBubble(answer,'bot');
+ }catch(e){wait.remove();history.pop();addBubble('Could not connect: '+e.message,'bot')}
+ finally{$('#sendBtn').disabled=false;promptBox.focus()}
+}
+$('#sendBtn').onclick=send;
+promptBox.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send()}});
+</script>
+</body></html>
